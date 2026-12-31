@@ -242,6 +242,8 @@ address{font-style:normal}
 
 /* Rendering cost: skip layout/paint for sections below the fold until needed */
 .section,.site-footer{content-visibility:auto;contain-intrinsic-size:auto 700px}
+/* Instagram's embed.js measures scroll position to decide which posts to render; content-visibility:auto's clamped layout box throws that off, so this section is exempt */
+.insta-section{content-visibility:visible}
 .compare{table-layout:fixed}
 .compare thead th:first-child,.compare thead td:first-child{width:24%}
 
