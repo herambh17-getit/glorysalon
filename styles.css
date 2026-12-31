@@ -234,7 +234,7 @@ address{font-style:normal}
 .academy{display:grid;gap:20px}
 .academy>*{min-width:0}
 .insta-grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.insta-grid blockquote.instagram-media{min-height:580px;margin:0 !important;width:100% !important;min-width:0 !important}
+.insta-grid .instagram-media{min-height:580px;margin:0 !important;width:100% !important;min-width:0 !important}
 .foot-links{border-top:1px solid var(--rose);margin-top:30px;padding-top:20px}
 .foot-links ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px}
 @media (min-width:880px){.academy{grid-template-columns:1fr 1.4fr;gap:56px;align-items:center}}
